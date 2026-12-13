@@ -13,9 +13,9 @@
 
   var T = {
     mn: {
-      badge: "📘 Солонгос улсын хууль дүрэм",
-      badgeUrl: "https://www.facebook.com/MonKoreaLaw",
-      meUrl: "https://m.me/MonKoreaLaw",
+      badge: "📘 DAON Visa & Immigration Korea",
+      badgeUrl: "https://www.facebook.com/profile.php?id=61596826095438",
+      meUrl: "https://m.me/61596826095438",
       title: "2027 оны Татварын тайлан ба Буцаан олголт (12/31-ээс өмнө шалгах)",
       sub: "БНСУ-д хувиараа хөдөлмөр эрхэлдэг болон фриланс (3.3%) орлоготой гадаад иргэдэд зориулсан мэдээлэл",
       tabs: ["1. 10 сек шалгалт · 12/31", "2. Шалгуулах хүсэлт (Мессенжер)"],
@@ -113,9 +113,9 @@
       footerBtn: "Visit Facebook Page →"
     },
     ko: {
-      badge: "📘 Солонгос улсын хууль дүрэм",
-      badgeUrl: "https://www.facebook.com/MonKoreaLaw",
-      meUrl: "https://m.me/MonKoreaLaw",
+      badge: "📘 다온행정사 (DAON 행정사)",
+      badgeUrl: "https://www.facebook.com/profile.php?id=61596826095438",
+      meUrl: "https://m.me/61596826095438",
       title: "2027년 종합소득세·세금 환급 12월 31일 전 필수 점검",
       sub: "한국 내 프리랜서(3.3%)·개인사업자 외국인을 위한 연말 소득·환급 점검 안내",
       tabs: ["1. 10초 자가진단 · 12/31", "2. 환급 조회 신청 (메신저)"],
@@ -163,9 +163,9 @@
       footerBtn: "페이스북 페이지 보기 →"
     },
     vi: {
-      badge: "📘 Солонгос улсын хууль дүрэм",
-      badgeUrl: "https://www.facebook.com/MonKoreaLaw",
-      meUrl: "https://m.me/MonKoreaLaw",
+      badge: "📘 DAON Visa & Immigration Korea",
+      badgeUrl: "https://www.facebook.com/profile.php?id=61596826095438",
+      meUrl: "https://m.me/61596826095438",
       title: "Kiểm tra Thuế & Hoàn thuế 2027 (Trước ngày 31/12/2026)",
       sub: "Thông tin kiểm tra thu nhập cuối năm cho người làm tự do (3.3%) và hộ kinh doanh tại Hàn Quốc",
       tabs: ["1. Kiểm tra 10s · 31/12", "2. Đăng ký tra cứu (Messenger)"],
@@ -213,9 +213,9 @@
       footerBtn: "Xem trang Facebook →"
     },
     ru: {
-      badge: "📘 Солонгос улсын хууль дүрэм",
-      badgeUrl: "https://www.facebook.com/MonKoreaLaw",
-      meUrl: "https://m.me/MonKoreaLaw",
+      badge: "📘 DAON Visa & Immigration Korea",
+      badgeUrl: "https://www.facebook.com/profile.php?id=61596826095438",
+      meUrl: "https://m.me/61596826095438",
       title: "Проверка налогов и возврата на 2027 год (до 31.12.2026)",
       sub: "Информация для фрилансеров (3.3%) и индивидуальных предпринимателей в Корее",
       tabs: ["1. Тест 10 сек · 31.12", "2. Заявка (Messenger)"],
@@ -263,9 +263,9 @@
       footerBtn: "Перейти на страницу Facebook →"
     },
     my: {
-      badge: "📘 Солонгос улсын хууль дүрэм",
-      badgeUrl: "https://www.facebook.com/MonKoreaLaw",
-      meUrl: "https://m.me/MonKoreaLaw",
+      badge: "📘 DAON Visa & Immigration Korea",
+      badgeUrl: "https://www.facebook.com/profile.php?id=61596826095438",
+      meUrl: "https://m.me/61596826095438",
       title: "၂၀၂၇ ဝင်ငွေခွန်နှင့် အခွန်ပြန်အမ်းငွေ စစ်ဆေးရန် (၁၂/၃၁ မတိုင်မီ)",
       sub: "ကိုရီးယားရှိ Freelancer (3.3%) နှင့် ကိုယ်ပိုင်လုပ်ငန်းရှင်များအတွက် နှစ်ကုန်အခွန်စစ်ဆေးရေး လမ်းညွှန်",
       tabs: ["၁. ၁၀ စက္ကန့် စစ်ဆေး", "၂. Messenger ဖြင့် လျှောက်ရန်"],
@@ -313,9 +313,9 @@
       footerBtn: "Facebook စာမျက်နှာသို့ သွားရန် →"
     },
     bn: {
-      badge: "📘 Солонгос улсын хууль дүрэм",
-      badgeUrl: "https://www.facebook.com/MonKoreaLaw",
-      meUrl: "https://m.me/MonKoreaLaw",
+      badge: "📘 DAON Visa & Immigration Korea",
+      badgeUrl: "https://www.facebook.com/profile.php?id=61596826095438",
+      meUrl: "https://m.me/61596826095438",
       title: "২০২৭ আয়কর ও ট্যাক্স রিফান্ড চেকলিস্ট (৩১ ডিসেম্বরের আগে)",
       sub: "কোরিয়ায় ফ্রিল্যান্সার (৩.৩%) ও ক্ষুদ্র ব্যবসায়ীদের জন্য বছর শেষের কর ও রিফান্ড তথ্য",
       tabs: ["১. ১০ সেকেন্ড চেক", "২. আবেদন (Messenger)"],
@@ -363,9 +363,9 @@
       footerBtn: "Facebook পেজ দেখুন →"
     },
     uz: {
-      badge: "📘 Солонгос улсын хууль дүрэм",
-      badgeUrl: "https://www.facebook.com/MonKoreaLaw",
-      meUrl: "https://m.me/MonKoreaLaw",
+      badge: "📘 DAON Visa & Immigration Korea",
+      badgeUrl: "https://www.facebook.com/profile.php?id=61596826095438",
+      meUrl: "https://m.me/61596826095438",
       title: "2027-yil Soliq va Qaytarim Tekshiruvi (31-dekabrgacha)",
       sub: "Koreyadagi frilanser (3.3%) va tadbirkorlar uchun yil oxiri soliq ma’lumoti",
       tabs: ["1. 10 soniyalik tekshiruv", "2. Ariza (Messenger)"],
@@ -413,9 +413,9 @@
       footerBtn: "Facebook sahifasiga o‘tish →"
     },
     ur: {
-      badge: "📘 Солонгос улсын хууль дүрэм",
-      badgeUrl: "https://www.facebook.com/MonKoreaLaw",
-      meUrl: "https://m.me/MonKoreaLaw",
+      badge: "📘 DAON Visa & Immigration Korea",
+      badgeUrl: "https://www.facebook.com/profile.php?id=61596826095438",
+      meUrl: "https://m.me/61596826095438",
       title: "2027 ٹیکس اور ریفنڈ چیک لسٹ (31 دسمبر 2026 سے پہلے)",
       sub: "کوریا میں فری لانسرز (3.3%) اور ذاتی کاروباری افراد کے لیے سال کے آخر کی رہنمائی",
       tabs: ["1. 10 سیکنڈ چیک", "2. درخواست (Messenger)"],
