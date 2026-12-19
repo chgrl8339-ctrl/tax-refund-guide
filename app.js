@@ -480,12 +480,14 @@
     return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  var TAP_HINT = {"mn":"👇 Дарж дэлгэрэнгүй шалгана уу","ko":"👇 항목을 눌러서 확인하세요","en":"👇 Tap each tab to check","vi":"👇 Chạm từng mục để xem","ru":"👇 Нажмите на раздел, чтобы проверить","my":"👇 အသေးစိတ် ကြည့်ရန် နှိပ်ပါ","bn":"👇 দেখতে প্রতিটি ট্যাবে ট্যাপ করুন","uz":"👇 Tekshirish uchun boʻlimga bosing","ur":"👇 دیکھنے کے لیے ہر ٹیب پر ٹیپ کریں","th":"👇 แตะแต่ละหัวข้อเพื่อตรวจสอบ","km":"👇 ចុចលើផ្នែកនីមួយៗដើម្បីពិនិត្យ","tl":"👇 Pindutin ang bawat tab para tingnan"};
   function render() {
     root.setAttribute("dir", state.lang === "ur" ? "rtl" : "ltr");
     var t = T[state.lang] || T.mn;
     var html = "";
     html += '<div class="topbar">';
     html += '<a class="fb-badge" href="' + esc(t.badgeUrl) + '" target="_blank" rel="noopener">' + esc(t.badge) + '</a>';
+    html += '<div class="lang-hint">Tap a flag to change language 👇</div>';
     html += '<div class="lang-switch">';
     LANGS.forEach(function (l) {
       html += '<button class="lang-btn' + (state.lang === l.code ? " active" : "") + '" data-lang="' + l.code + '">' + esc(l.label) + '</button>';
@@ -497,6 +499,7 @@
     html += '<p>' + esc(t.sub) + '</p>';
     html += '</div>';
 
+    html += '<div class="tap-hint">' + (TAP_HINT[state.lang] || TAP_HINT.en) + '</div>';
     html += '<div class="tabs">';
     t.tabs.forEach(function (tb, idx) {
       html += '<button class="tab-btn' + (state.tab === idx ? " active" : "") + '" data-tab="' + idx + '">' + esc(tb) + '</button>';
